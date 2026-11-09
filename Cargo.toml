@@ -2,7 +2,7 @@
 name = "rotate-video"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license = "AGPL-3.0-only"
 description = "Rotate a video as a 3D volume (width x height x time) around the X, Y and Z axes"
 repository = "https://github.com/lukaszgryglicki/rotate-video"
 readme = "README.md"

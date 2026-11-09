@@ -172,4 +172,4 @@ command that produced it.
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE).
+AGPL-3.0-only, see [LICENSE](LICENSE).
